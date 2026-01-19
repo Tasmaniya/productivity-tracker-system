@@ -1,0 +1,29 @@
+# Compiled class files
+*.class
+
+# Gradle
+.gradle/
+build/
+out/
+gradle-app.setting
+
+# IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# System
+*.orig
+*.bak
+*.tmp
